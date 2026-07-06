@@ -1,0 +1,8 @@
+2026-07-06 09:00:01 INFO Application started
+2026-07-06 09:01:12 WARNING Cache miss for user profile
+2026-07-06 09:02:44 ERROR Database connection failed
+this line is malformed and should be skipped
+[INFO] 2026-07-06 09:03:10 - Health check passed
+ERROR 2026/07/06 09:05:00 - Database connection failed
+2026-07-06T10:12:00 WARNING Disk space low
+2026-07-06 11:30:15 INFO Application stopped
